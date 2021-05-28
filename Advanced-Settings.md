@@ -17,9 +17,10 @@ Currently 3 options can be turned on with this button.
 </ol>
 
 ## 4.Different buttons to deal with the expanding section of Advanced Settings.
-  -Pause AutoResize Countdown - to pause the timer to re-hide the Advanced section (the timer will re-continue)
-  -Shrink - to immediately re-hide the Advanced section (the timer will be cancelled)
-  -Keep Expanded - to keep the Advanced section expanded (the timer will be cancelled)
+  - Pause AutoResize Countdown - to pause the timer to re-hide the Advanced section (the timer will re-continue)
+  - Shrink - to immediately re-hide the Advanced section (the timer will be cancelled)
+  - Keep Expanded - to keep the Advanced section expanded (the timer will be cancelled)
 ## 5.API Key Button
-    1. The last but perhaps the most important button.\
-       This button will show/hide the API Key button in normal interface. This API Key button will allow the user to view/edit the meteostat API Key.
+The last but perhaps the most important button.\
+This button will show/hide the API Key button in normal interface.\
+This API Key button will allow the user to view/edit the meteostat API Key.
