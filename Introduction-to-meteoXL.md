@@ -8,11 +8,10 @@ The parts of the code where xml data was returned such as some geolocation API c
 
 ## External modules
 The following modules were incorporated into this tool (with some degrees of code adjustments)
-<ul>
-<li> [NICIP address](https://myengineeringworld.net/2014/12/public-ip-mac-address-vba.html) </li>
-<li> [JSON Parser](https://medium.com/swlh/excel-vba-parse-json-easily-c2213f4d8e7a) </li>
-<li> [load-url-image](https://www.mrexcel.com/board/threads/load-url-image-into-userform.1060189) </li>
-</ul>
+  - [NIC to IP address](https://myengineeringworld.net/2014/12/public-ip-mac-address-vba.html)
+  - [JSON Parser](https://medium.com/swlh/excel-vba-parse-json-easily-c2213f4d8e7a)
+  - [load-url-image onto userform](https://www.mrexcel.com/board/threads/load-url-image-into-userform.1060189)
+
 
 ## The flow
 ### 1. NIC to Internal & External/Public IP
