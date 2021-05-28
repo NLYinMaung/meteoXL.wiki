@@ -6,11 +6,12 @@
 Since meteostat returns data in a JSON format and MS Excel 2010 VBA (the development environment for this tool) has no JSON support, this [JSON Parser](https://medium.com/swlh/excel-vba-parse-json-easily-c2213f4d8e7a) module was used.\
 The parts of the code where xml data was returned such as some geolocation API calls, MSXML2 was used.
 
-## External modules (with some degrees of code adjustments)
+## External modules
+The following modules were incorporated into this tool (with some degrees of code adjustments)
 <ul>
-<li>[NIC to Internal/External/Public IP address](https://myengineeringworld.net/2014/12/public-ip-mac-address-vba.html)</li>
-<li>[JSON Parser](https://medium.com/swlh/excel-vba-parse-json-easily-c2213f4d8e7a)</li>
-<li>[load-url-image into userform](https://www.mrexcel.com/board/threads/load-url-image-into-userform.1060189/)</li>
+<li> [NICIP address](https://myengineeringworld.net/2014/12/public-ip-mac-address-vba.html) </li>
+<li> [JSON Parser](https://medium.com/swlh/excel-vba-parse-json-easily-c2213f4d8e7a) </li>
+<li> [load-url-image](https://www.mrexcel.com/board/threads/load-url-image-into-userform.1060189) </li>
 </ul>
 
 ## The flow
