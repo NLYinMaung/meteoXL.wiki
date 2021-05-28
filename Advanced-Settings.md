@@ -10,9 +10,11 @@ This list has all the REST API and non-API sites used in this tool.\
 It was meant to help those who wants to create their own similar projects.
 ## 3.Developer Options
 Currently 3 options can be turned on with this button.
-    1. WeatherInfo Server replies
-    2. Weather Station info Server replies
-    3. The constructed URL (sans API Key as Header field) that can be copied and checked via tools like Postman.
+<ol>
+    <li>1. WeatherInfo Server replies</li>
+    <li>2. Weather Station info Server replies</li>
+    <li>3. The constructed URL (sans API Key as Header field) that can be copied and checked via tools like Postman.</li>
+</ol>
 ## 4.Different buttons to deal with the expanding section of Advanced Settings.
     1. Pause AutoResize Countdown - to pause the timer to re-hide the Advanced section (the timer will re-continue)
     2. Shrink - to immediately re-hide the Advanced section (the timer will be cancelled)
