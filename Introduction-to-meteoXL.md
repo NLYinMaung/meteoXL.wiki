@@ -10,10 +10,12 @@ The parts of the code where xml data was returned such as some geolocation API c
 ### 1. NIC to Internal & External/Public IP
 Initially, the External/Public IP address of the user's NIC was identified, using a combination of WMI and REST API call to **[dnsomatic](myip.dnsomatic.com)**.\
 This NIC may or may not be the exact NIC associated with that External IP address but most of the times, it should.
-### 2. IP to Country
-Then the country and the city were identified using another REST API call to [ipapi](ipapi.co).
-### 3. IP to Lat/Lon
-The Geolocation of the External IP address was retrieved also from the IP to Country call to [ipapi](ipapi.co).
+### 2. IP to Country & IP to Lat/Lon
+Then the country and the city were identified using another REST API call to [ipapi](ipapi.co).\
+The same call also provides the Lat/Lon Geolocation of the External IP address.
+### 3. Country Flag
+The country code returned by [ipapi](ipapi.co) was used to fetch the country flag from [flagcdn](flagcdn.com).\
+Please note that this is not a REST API Call but rather using a Windows API call, URLDownloadToFile to download the flag jpg file and the upload it into a userform image control.
 ### 4. IP to Altitude
 [opentopodata](api.opentopodata.org) was used to get the altitude of the location pointed by the Lat/Lon from the above step.
 ### 5. IP to Street address
