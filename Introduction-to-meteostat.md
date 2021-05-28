@@ -7,5 +7,5 @@
 
 ## API Endpoint limitations
 It should be noted here that:
-  - hourly data was limited to **10days/request** and
-  - daily data was limited to **370days/request**.
+  - retrieving hourly weather data was limited to **10days/request** and
+  - retrieving daily data was limited to **370days/request**.
