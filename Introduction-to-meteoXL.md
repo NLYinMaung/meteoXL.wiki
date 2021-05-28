@@ -8,16 +8,16 @@ The parts of the code where xml data was returned such as some geolocation API c
 
 ## The flow
 ### 1. NIC to Internal & External/Public IP
-Initially, the External/Public IP address of the user's NIC was identified, using a combination of WMI and REST API call to **myip.dnsomatic.com**.\
+Initially, the External/Public IP address of the user's NIC was identified, using a combination of WMI and REST API call to **[dnsomatic](myip.dnsomatic.com)**.\
 This NIC may or may not be the exact NIC associated with that External IP address but most of the times, it should.
 ### 2. IP to Country
-Then the country and the city were identified using another REST API call to ipapi.co.
+Then the country and the city were identified using another REST API call to [ipapi](ipapi.co).
 ### 3. IP to Lat/Lon
-The Geolocation of the External IP address was retrieved also from the IP to Country call to ipapi.co.
+The Geolocation of the External IP address was retrieved also from the IP to Country call to [ipapi](ipapi.co).
 ### 4. IP to Altitude
-api.opentopodata.org was used to get the altitude of the location pointed by the Lat/Lon from the above step.
+[opentopodata](api.opentopodata.org) was used to get the altitude of the location pointed by the Lat/Lon from the above step.
 ### 5. IP to Street address
-Another REST API call is made to geocode.xyz to get the Street Address of the External/Public IP address.\
+Another REST API call is made to [geocode.xyz](geocode.xyz) to get the Street Address of the External/Public IP address.\
 This is by no means accurate but was undertaken to show that it is possible and in the future, the results were expected to become more accurate.
 ### 6. Nearby Weather Stations
 The meteostat API provides infomation on a list of nearby(within a radius of 100km) weather stations.
