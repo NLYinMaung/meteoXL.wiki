@@ -1,5 +1,5 @@
 # Basics behind meteoXL
-<img src="https://github.com/NLYinMaung/meteoXL/blob/main/images/meteoXL%20on%202021-05-28_11-33-38%20masked.png" width="90%" height="90%"/><br>
+<img src="https://github.com/NLYinMaung/meteoXL/blob/main/images/meteoXL%20on%202021-05-28_11-33-38%20masked%20and%20cropped.png" width="90%" height="90%"/><br>
 
 ## The Code
 **meteoXL** works behind a userform by employing REST API Calls to meteostat API endpoints using **WinHttpRequest** and **MSXML2**.\
